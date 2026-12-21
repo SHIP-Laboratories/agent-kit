@@ -1,0 +1,20 @@
+HTTP/2 405 
+date: Sun, 20 Dec 2026 19:12:45 GMT
+content-type: application/json; charset=utf-8
+x-network-build: 9bd287ed91a005996f73bf52fe0d75a4961d8cf6
+x-railway-edge: iad1
+x-railway-request-id: OZrI1JbqTVOprg_HY53eZw
+cf-cache-status: DYNAMIC
+allow: POST, OPTIONS
+cache-control: no-store
+server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains
+pragma: no-cache
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=cowjWqQz7eZg22nq%2FxHzYligKCLw1u1%2B4HyclxuwuTPtxmybP3IyGQsYMoEzUTz0mee0KH0xMIFeaEou1y12uD1AFw6hXlVOChA1psANb3jKTgnDnSGQFCuOTfvRMtQl3odV3LpKCUy2JIug4yc%3D"}]}
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-hikari-trace: iad1.trg5
+cf-ray: a6d0f5d859eb5001-IAD
+alt-svc: h3=":443"; ma=86400
+

@@ -1,0 +1,17 @@
+{
+  "name": "agent-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable agent-integration kit for Next.js App Router projects.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:registry": "node scripts/build-registry.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "next": "^15.1.3",
+    "react": "^19.0.0",
+    "typescript": "^5.7.2"
+  }
+}
