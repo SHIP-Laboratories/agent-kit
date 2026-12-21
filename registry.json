@@ -1,0 +1,229 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "agent-kit",
+  "homepage": "https://github.com/SHIP-Laboratories/agent-kit",
+  "items": [
+    {
+      "name": "agent-kit",
+      "type": "registry:item",
+      "title": "Agent kit",
+      "description": "Full agent-integration kit: config, lib, UI components, and Next.js App Router endpoints.",
+      "dependencies": ["next", "react"],
+      "files": [
+        {
+          "path": "config/agent-kit.config.ts",
+          "type": "registry:file",
+          "target": "agent-kit/config/agent-kit.config.ts"
+        },
+        {
+          "path": "lib/skill.ts",
+          "type": "registry:file",
+          "target": "agent-kit/lib/skill.ts"
+        },
+        {
+          "path": "components/index.ts",
+          "type": "registry:component",
+          "target": "agent-kit/components/index.ts"
+        },
+        {
+          "path": "components/AgentIntegrationSection.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/AgentIntegrationSection.tsx"
+        },
+        {
+          "path": "components/HighlightedHeadline.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/HighlightedHeadline.tsx"
+        },
+        {
+          "path": "components/AgentPromptCard.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/AgentPromptCard.tsx"
+        },
+        {
+          "path": "components/AgentLaunchRow.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/AgentLaunchRow.tsx"
+        },
+        {
+          "path": "components/AgentStatus.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/AgentStatus.tsx"
+        },
+        {
+          "path": "components/EndpointReferenceList.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/EndpointReferenceList.tsx"
+        },
+        {
+          "path": "components/icons.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/icons.tsx"
+        },
+        {
+          "path": "endpoints/app/SKILL.md/route.ts",
+          "type": "registry:file",
+          "target": "app/SKILL.md/route.ts"
+        },
+        {
+          "path": "endpoints/app/.well-known/agent-skills/index.json/route.ts",
+          "type": "registry:file",
+          "target": "app/.well-known/agent-skills/index.json/route.ts"
+        },
+        {
+          "path": "endpoints/app/.well-known/agent-skills/[skill]/SKILL.md/route.ts",
+          "type": "registry:file",
+          "target": "app/.well-known/agent-skills/[skill]/SKILL.md/route.ts"
+        },
+        {
+          "path": "endpoints/app/llms.txt/route.ts",
+          "type": "registry:file",
+          "target": "app/llms.txt/route.ts"
+        },
+        {
+          "path": "endpoints/app/api/app/route.ts",
+          "type": "registry:file",
+          "target": "app/api/app/route.ts"
+        },
+        {
+          "path": "endpoints/app/robots.ts",
+          "type": "registry:file",
+          "target": "app/robots.ts"
+        },
+        {
+          "path": "endpoints/app/md/[[...path]]/route.ts",
+          "type": "registry:file",
+          "target": "app/md/[[...path]]/route.ts"
+        },
+        {
+          "path": "endpoints/middleware.ts",
+          "type": "registry:file",
+          "target": "middleware.ts"
+        },
+        {
+          "path": "endpoints/next.config.rewrites.ts",
+          "type": "registry:file",
+          "target": "agent-kit/next.config.rewrites.ts"
+        }
+      ]
+    },
+    {
+      "name": "agent-kit-ui",
+      "type": "registry:item",
+      "title": "Agent kit UI",
+      "description": "Agent-integration UI: config, components, and generic icons.",
+      "dependencies": ["react"],
+      "files": [
+        {
+          "path": "config/agent-kit.config.ts",
+          "type": "registry:file",
+          "target": "agent-kit/config/agent-kit.config.ts"
+        },
+        {
+          "path": "components/index.ts",
+          "type": "registry:component",
+          "target": "agent-kit/components/index.ts"
+        },
+        {
+          "path": "components/AgentIntegrationSection.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/AgentIntegrationSection.tsx"
+        },
+        {
+          "path": "components/HighlightedHeadline.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/HighlightedHeadline.tsx"
+        },
+        {
+          "path": "components/AgentPromptCard.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/AgentPromptCard.tsx"
+        },
+        {
+          "path": "components/AgentLaunchRow.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/AgentLaunchRow.tsx"
+        },
+        {
+          "path": "components/AgentStatus.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/AgentStatus.tsx"
+        },
+        {
+          "path": "components/EndpointReferenceList.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/EndpointReferenceList.tsx"
+        },
+        {
+          "path": "components/icons.tsx",
+          "type": "registry:component",
+          "target": "agent-kit/components/icons.tsx"
+        }
+      ]
+    },
+    {
+      "name": "agent-kit-endpoints",
+      "type": "registry:item",
+      "title": "Agent kit endpoints",
+      "description": "Agent-facing Next.js App Router endpoints: SKILL.md, agent-skills index, /api/app, robots.ts, llms.txt, Markdown routes, and middleware.",
+      "dependencies": ["next"],
+      "files": [
+        {
+          "path": "config/agent-kit.config.ts",
+          "type": "registry:file",
+          "target": "agent-kit/config/agent-kit.config.ts"
+        },
+        {
+          "path": "lib/skill.ts",
+          "type": "registry:file",
+          "target": "agent-kit/lib/skill.ts"
+        },
+        {
+          "path": "endpoints/app/SKILL.md/route.ts",
+          "type": "registry:file",
+          "target": "app/SKILL.md/route.ts"
+        },
+        {
+          "path": "endpoints/app/.well-known/agent-skills/index.json/route.ts",
+          "type": "registry:file",
+          "target": "app/.well-known/agent-skills/index.json/route.ts"
+        },
+        {
+          "path": "endpoints/app/.well-known/agent-skills/[skill]/SKILL.md/route.ts",
+          "type": "registry:file",
+          "target": "app/.well-known/agent-skills/[skill]/SKILL.md/route.ts"
+        },
+        {
+          "path": "endpoints/app/llms.txt/route.ts",
+          "type": "registry:file",
+          "target": "app/llms.txt/route.ts"
+        },
+        {
+          "path": "endpoints/app/api/app/route.ts",
+          "type": "registry:file",
+          "target": "app/api/app/route.ts"
+        },
+        {
+          "path": "endpoints/app/robots.ts",
+          "type": "registry:file",
+          "target": "app/robots.ts"
+        },
+        {
+          "path": "endpoints/app/md/[[...path]]/route.ts",
+          "type": "registry:file",
+          "target": "app/md/[[...path]]/route.ts"
+        },
+        {
+          "path": "endpoints/middleware.ts",
+          "type": "registry:file",
+          "target": "middleware.ts"
+        },
+        {
+          "path": "endpoints/next.config.rewrites.ts",
+          "type": "registry:file",
+          "target": "agent-kit/next.config.rewrites.ts"
+        }
+      ]
+    }
+  ]
+}

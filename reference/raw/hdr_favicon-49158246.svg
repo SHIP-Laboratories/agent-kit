@@ -1,0 +1,21 @@
+HTTP/2 200 
+date: Sun, 20 Dec 2026 19:12:46 GMT
+content-type: image/svg+xml
+content-length: 534
+x-frame-options: DENY
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=90DrtwduYQbm7rdXx5NVYV5LL9HfHF232dJ%2B5r%2FSvv6GI6hn3oo4qYa0veI3C4hODPeiikvYVpFqj0R%2Fen%2BDgCQrkt%2B01fDxwL9cjccocYWkW2ukaYV6QanPky0kABngrGDMRfULjWAYkg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-origin: *
+cache-control: public, max-age=14400, must-revalidate
+etag: "83fd8a558ba9576f8a2687e719f54230"
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+server: cloudflare
+accept-ranges: bytes
+cf-cache-status: MISS
+cf-ray: a6d0f5e44b03d969-IAD
+alt-svc: h3=":443"; ma=86400
+

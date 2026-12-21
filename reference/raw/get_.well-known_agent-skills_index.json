@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "ntwrk-party",
+      "type": "skill-md",
+      "description": "Helps a person join ntwrk.party: draft and approve a profile in their own agent, verify their phone and choose connector access in their browser, then record the approved profile through the app's connector.",
+      "url": "/.well-known/agent-skills/ntwrk-party/SKILL.md",
+      "digest": "sha256:126dbb28b5b5f0d4cb019e1e4fcf45d5d82864f9d59803b19614f66bdcc096bb"
+    },
+    {
+      "name": "slop-date",
+      "type": "skill-md",
+      "description": "Helps a person join slop.date: draft and approve a profile in their own agent, verify their phone and choose connector access in their browser, then record the approved profile through the app's connector.",
+      "url": "/.well-known/agent-skills/slop-date/SKILL.md",
+      "digest": "sha256:4e930ad0978ea7e92ac01f5e5b19b2ef6c87e3e3fbe09be7d9b73addda3082b3"
+    },
+    {
+      "name": "peon-biz",
+      "type": "skill-md",
+      "description": "Explains peon.biz, a hiring service by text message that introduces people looking for work to teams that are hiring, and helps a person sign themselves up in this conversation, with their own phone confirmation in their own browser or their own text message. Use when someone asks what peon.biz is, who can use it, how introductions work, how to join, what happens to their data, or how to stop, leave or delete. Never signs up anyone other than the person, never asks for or types a phone number or verification code, never applies to jobs and never contacts candidates or employers.",
+      "url": "/.well-known/agent-skills/peon-biz/SKILL.md",
+      "digest": "sha256:a6f2e88001b2f04fa1bf51b57a9bc3045c44b518c0a9fe4948ce4651303c3331"
+    },
+    {
+      "name": "friends-help",
+      "type": "skill-md",
+      "description": "Helps a person join friends.help: draft and approve a profile in their own agent, verify their phone and choose connector access in their browser, then record the approved profile through the app's connector.",
+      "url": "/.well-known/agent-skills/friends-help/SKILL.md",
+      "digest": "sha256:f78954eadd843ba80c7e704c8cd795c3df84e61fb333d93bf63a7e9717937a38"
+    }
+  ]
+}
